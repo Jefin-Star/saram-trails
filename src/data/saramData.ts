@@ -920,10 +920,10 @@ export const JOURNEY_STEPS: Pillar[] = [
 ];
 
 export const CONTACT_INFO = {
-  whatsappDisplay: '+91 81368 90767',
-  whatsappHref: 'https://wa.me/918136890767',
-  email: 'saramtrails@zohomail.in',
-  emailHref: 'mailto:saramtrails@zohomail.in',
+  whatsappDisplay: '+91 8547 704 767',
+  whatsappHref: 'https://wa.me/918547704767',
+  email: 'saramtrails@gmail.com',
+  emailHref: 'mailto:saramtrails@gmail.com',
   instagramHandle: '@saramtrails',
   instagramHref:
     'https://www.instagram.com/saramtrails?utm_source=qr&evlk=NmJoOWF6cnVwdWQ2',
