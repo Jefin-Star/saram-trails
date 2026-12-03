@@ -18,10 +18,10 @@ export default function EthosSection() {
                 Professionally Managed Travel Rooted in Kochi Hospitality
               </h2>
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#565D58]">
-                Based in Kochi, Kerala, Saram Trails is a dedicated travel
-                service provider trusted for executive chauffeur-driven cars,
-                senior-citizen-friendly spiritual pilgrimage circuits, and
-                unhurried family houseboat cruises.
+                Tailored chauffeur-driven journeys and serene hospitality designed
+                around your pace. Departing from Kochi, we craft personalized
+                journeys across God&rsquo;s Own Country, South India, revered
+                pilgrimage routes, and curated global destinations for families
               </p>
 
               {/* Core Philosophy Block — Clean surface & hairline border (no thick left bar) */}

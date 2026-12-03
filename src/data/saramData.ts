@@ -14,6 +14,8 @@ export const IMAGES = {
   kashiGanga: '/src/assets/images/dest_kashi_ganga_1796190988758.jpg',
   dubaiSkyline: '/src/assets/images/dest_dubai_skyline_1796190988992.jpg',
   londonThames: '/src/assets/images/dest_london_thames_1796190989803.jpg',
+  heroTrekking: '/src/assets/images/hero_trekking_hiking_1796283709143.jpg',
+  heroAyurveda: '/src/assets/images/hero_ayurveda_retreat_1796283709008.jpg',
 };
 
 export interface HeroSlide {
@@ -35,16 +37,24 @@ export const HERO_SLIDES: HeroSlide[] = [
     alt: 'Traditional wooden Kerala houseboat gliding across calm palm-lined backwaters at sunrise',
   },
   {
-    id: 'munnar',
-    label: '02. Misty Tea Highlands',
-    region: 'Munnar · Vagamon · Wayanad',
-    caption: 'Unrushed hillside drives through cloud-kissed tea estates',
-    image: IMAGES.munnar,
-    alt: 'Misty rolling tea plantations in Munnar, Kerala illuminated by golden morning sunlight',
+    id: 'trekking',
+    label: '02. Trekking and Hiking',
+    region: 'Munnar · Wayanad · Himalayas',
+    caption: 'Guided mountain ridge trails and scenic highland hikes',
+    image: IMAGES.heroTrekking,
+    alt: 'Mountain trekking trail winding along lush emerald Western Ghats ridges at sunrise',
+  },
+  {
+    id: 'ayurda-retreats',
+    label: '03. Ayurda Retreats',
+    region: 'Kerala Heritage Sanctuary · Wellness',
+    caption: 'Restorative Ayurvedic healing in tranquil courtyard retreats',
+    image: IMAGES.heroAyurveda,
+    alt: 'Traditional Kerala wooden nalukettu courtyard and herbal gardens at an Ayurveda wellness retreat',
   },
   {
     id: 'temples',
-    label: '03. Sacred Sanctums',
+    label: '04. Sacred Sanctums',
     region: '108 Shivalaya · Char Dham · Kashi',
     caption: 'Reverent pilgrimage circuits arranged with elder-friendly care',
     image: IMAGES.temple,
